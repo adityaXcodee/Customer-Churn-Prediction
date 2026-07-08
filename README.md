@@ -4,7 +4,7 @@ A Machine Learning web application that predicts whether a telecom customer is l
 
 ---
 
-## 🚀 Features
+## Features
 
 - Customer Churn Prediction
 - Machine Learning Models
@@ -19,7 +19,7 @@ A Machine Learning web application that predicts whether a telecom customer is l
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Python
 - Pandas
@@ -64,7 +64,7 @@ Customer-Churn-Prediction/
 
 ---
 
-## 📈 Model Performance
+##Model Performance
 
 | Model | Accuracy |
 |--------|----------|
@@ -75,7 +75,7 @@ Customer-Churn-Prediction/
 
 ---
 
-## 📷 Screenshots
+##  Screenshots
 
 ### Home Page
 
@@ -95,7 +95,7 @@ Customer-Churn-Prediction/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 Clone the repository
 
@@ -123,7 +123,7 @@ streamlit run app.py
 
 ---
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 - Bulk CSV Prediction
 - AI Insights
@@ -134,7 +134,7 @@ streamlit run app.py
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Aditya Kumar**
 

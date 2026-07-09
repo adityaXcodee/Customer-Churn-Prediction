@@ -33,67 +33,67 @@ st.markdown("---")
 # -----------------------------
 # Sidebar
 # -----------------------------
-st.sidebar.header("Customer Information")
-gender = st.sidebar.selectbox(
-    "Gender",
-    ["Female", "Male"]
-)
+# st.sidebar.header("Customer Information")
+# gender = st.sidebar.selectbox(
+#     "Gender",
+#     ["Female", "Male"]
+# )
 
-senior = st.sidebar.selectbox(
-    "Senior Citizen",
-    ["No", "Yes"]
-)
+# senior = st.sidebar.selectbox(
+#     "Senior Citizen",
+#     ["No", "Yes"]
+# )
 
-partner = st.sidebar.selectbox(
-    "Partner",
-    ["No", "Yes"]
-)
+# partner = st.sidebar.selectbox(
+#     "Partner",
+#     ["No", "Yes"]
+# )
 
-dependents = st.sidebar.selectbox(
-    "Dependents",
-    ["No", "Yes"]
-)
+# dependents = st.sidebar.selectbox(
+#     "Dependents",
+#     ["No", "Yes"]
+# )
 
-phone = st.sidebar.selectbox(
-    "Phone Service",
-    ["No", "Yes"]
-)
+# phone = st.sidebar.selectbox(
+#     "Phone Service",
+#     ["No", "Yes"]
+# )
 
-internet = st.sidebar.selectbox(
-    "Internet Service",
-    ["DSL", "Fiber optic", "No"]
-)
+# internet = st.sidebar.selectbox(
+#     "Internet Service",
+#     ["DSL", "Fiber optic", "No"]
+# )
 
-contract = st.sidebar.selectbox(
-    "Contract",
-    ["Month-to-month", "One year", "Two year"]
-)
+# contract = st.sidebar.selectbox(
+#     "Contract",
+#     ["Month-to-month", "One year", "Two year"]
+# )
 
-tenure = st.sidebar.slider(
-    "Tenure (Months)",
-    0,
-    72,
-    12
-)
+# tenure = st.sidebar.slider(
+#     "Tenure (Months)",
+#     0,
+#     72,
+#     12
+# )
 
-monthly = st.sidebar.number_input(
-    "Monthly Charges",
-    min_value=18.25,
-    max_value=120.0,
-    value=70.0
-)
+# monthly = st.sidebar.number_input(
+#     "Monthly Charges",
+#     min_value=18.25,
+#     max_value=120.0,
+#     value=70.0
+# )
 
-payment = st.sidebar.selectbox(
-    "Payment Method",
-    [
-        "Electronic check",
-        "Mailed check",
-        "Bank transfer (automatic)",
-        "Credit card (automatic)"
-    ]
-)
+# payment = st.sidebar.selectbox(
+#     "Payment Method",
+#     [
+#         "Electronic check",
+#         "Mailed check",
+#         "Bank transfer (automatic)",
+#         "Credit card (automatic)"
+#     ]
+# )
 
-predict = st.sidebar.button("Predict")
+# predict = st.sidebar.button("Predict")
 
 ## form 2 
 st.subheader("Customer Information")

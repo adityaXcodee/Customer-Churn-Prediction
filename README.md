@@ -1,4 +1,4 @@
-# 📊 Customer Churn Prediction Dashboard
+# Customer Churn Prediction Dashboard
 
 A Machine Learning web application that predicts whether a telecom customer is likely to churn based on customer information. The project is built using Python, Scikit-learn, XGBoost, and Streamlit.
 

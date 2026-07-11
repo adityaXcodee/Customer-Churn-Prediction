@@ -256,7 +256,7 @@ st.sidebar.markdown("---")
 
 st.sidebar.markdown("## 👨‍💻 Developer")
 
-st.sidebar.write("**Aditya Kumar**")
+st.sidebar.write("**Aditya**")
 
 st.sidebar.write(" B.Tech AIML")
 

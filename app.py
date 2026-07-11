@@ -258,11 +258,11 @@ st.sidebar.markdown("## 👨‍💻 Developer")
 
 st.sidebar.write("**Aditya Kumar**")
 
-st.sidebar.write("🎓 B.Tech AIML")
+st.sidebar.write(" B.Tech AIML")
 
-st.sidebar.write("📊 Machine Learning Project")
+st.sidebar.write(" Machine Learning Project")
 
-st.sidebar.write("🧠 Customer Churn Prediction")
+st.sidebar.write(" Customer Churn Prediction")
 
 st.sidebar.markdown("---")
 
@@ -270,7 +270,7 @@ st.sidebar.info(
     """
 **Model Used**
 
-🌲 Random Forest
+ Random Forest
 
 Accuracy: **79.31%**
 

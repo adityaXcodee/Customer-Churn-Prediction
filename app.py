@@ -22,7 +22,7 @@ features = joblib.load("models/features.pkl")
 # -----------------------------
 # Title
 # -----------------------------
-st.title("📊 Customer Churn Prediction Dashboard")
+st.title("Customer Churn Prediction Dashboard")
 
 st.write(
     "Predict whether a customer is likely to leave the company."
